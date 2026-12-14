@@ -77,6 +77,7 @@ export function ImageDrop({ label, hint, previewUrl, onSelect, onError }: ImageD
         <input
           id={inputId}
           type="file"
+          aria-label={`${label} image`}
           accept={ALLOWED_IMAGE_TYPES.join(",")}
           className="sr-only"
           onChange={(event) => {
