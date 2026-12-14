@@ -35,6 +35,15 @@
 !locales/
 !locales/**
 
+# Web demo (Next.js front end deployed to Vercel; web/.gitignore handles build output)
+!/web/
+!/web/**
+
+# Sample GPU backend for the web demo
+!/backend/
+!/backend/*.py
+!/backend/*.txt
+
 # Test files
 !tests/
 !tests/**/
