@@ -35,6 +35,10 @@
 !locales/
 !locales/**
 
+# Web demo (Next.js front end deployed to Vercel; web/.gitignore handles build output)
+!/web/
+!/web/**
+
 # Test files
 !tests/
 !tests/**/
