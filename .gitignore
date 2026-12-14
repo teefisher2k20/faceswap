@@ -39,6 +39,11 @@
 !/web/
 !/web/**
 
+# Sample GPU backend for the web demo
+!/backend/
+!/backend/*.py
+!/backend/*.txt
+
 # Test files
 !tests/
 !tests/**/

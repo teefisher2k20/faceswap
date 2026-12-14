@@ -13,7 +13,7 @@ Content-Type: image/png | image/jpeg | image/webp
 const STEPS = [
   {
     title: "Host a GPU backend",
-    body: "Run Faceswap on a GPU machine (a cloud VM or a GPU inference service) behind a small HTTP server that implements the endpoint below.",
+    body: "Run Faceswap on a GPU machine (a cloud VM or a GPU inference service) using the sample server in the repo's backend/ folder, or any HTTP server that implements the endpoint below.",
   },
   {
     title: "Set the environment variables",
